@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this research software and identify the edition and commit used."
+title: "Murmur Harmonic Relational Network (MHRN): D00–D19 and A0–A12"
+type: software
+authors:
+  - family-names: "Dedics"
+    given-names: "Máté"
+version: "2026.12.31"
+license: MPL-2.0
+keywords:
+  - relational learning
+  - time series
+  - active learning
+  - machine learning
+references:
+  - type: report
+    title: "Murmur Harmonic Relational Network: Representation, Retrieval and Local Adaptation"
+    authors:
+      - family-names: "Dedics"
+        given-names: "Máté"
+    doi: "10.5281/zenodo.25838937"
+    year: 2026

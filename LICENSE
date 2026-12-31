@@ -1,0 +1,31 @@
+MHRN · Murmur Harmonic Relational Network
+Copyright © 2026 Máté Dedics, to the extent rights subsist and are held by the author.
+
+Different components have different terms. This is not a choice between two
+licenses for the same file. See RIGHTS.tsv inside the ZIP for the paths in this edition.
+
+SOFTWARE · MPL-2.0
+The original program source, including tests, tools, training and validation
+code, is subject to the Mozilla Public License, version 2.0. A copy is in
+MPL-2.0.txt and at https://mozilla.org/MPL/2.0/.
+This notice applies by directory and file type to original source in mhrn/,
+tests/, tools/, pool/, history/ and the root. When distributing covered
+software, retain applicable notices and offer the covered source as required
+by the MPL. Exhibit B in the license text is a template, not an election.
+
+DOCUMENTATION · CC-BY-4.0
+Original research prose, diagrams, tables of aggregate findings and the
+original expression in the accompanying reports are licensed under Creative
+Commons Attribution 4.0 International. See CC-BY-4.0.txt and
+https://creativecommons.org/licenses/by/4.0/. Credit Máté Dedics, identify
+MHRN and the version, retain supplied notices, link to the license and
+indicate changes. In HTML, this covers original narrative and illustrations.
+Original embedded program code uses MPL-2.0. Embedded data follow their source.
+
+EXCLUSIONS
+Neither grant extends to third-party material, independently supplied data,
+weights, training snapshots, feature banks, unclassified raw records, archives
+or branding. No additional permission is granted here for those items.
+The exclusion of a container does not cancel an independent license on a
+component. Facts, ideas and uses allowed by law remain unaffected.
+See THIRD_PARTY_NOTICES.md, TRADEMARKS.md.
